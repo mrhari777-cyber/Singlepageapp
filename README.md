@@ -1,2 +1,2 @@
 # Singlepageapp
-My information 
+My  personal information 
